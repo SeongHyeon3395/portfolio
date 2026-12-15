@@ -1,0 +1,4 @@
+.figma/make/install text eol=lf
+.figma/make/dev text eol=lf
+.figma/make/deploy-preview text eol=lf
+.figma/make/deploy text eol=lf
